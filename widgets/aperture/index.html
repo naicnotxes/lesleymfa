@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>color</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <style>
+        body {
+    	background-color: black;
+    }
+
+    video {
+    	pointer-events: none;
+    }
+
+    video::-webkit-media-controls-start-playback-button {
+    	display: none!important;
+	    -webkit-appearance: none;
+    }
+
+    #slider {
+    	height:541px;
+    }
+
+    #slider .ui-slider-handle {
+      width: 0; 
+	  height: 0; 
+	  border-top: 20px solid transparent;
+	  border-bottom: 20px solid transparent; 	  
+	  border-right:20px solid white;
+	  border-left: 0px;
+	  background:none;
+      outline:none;
+	  visibility:visible!important;
+	}
+
+	.ui-slider-vertical {
+		visibility: hidden;
+	}
+
+
+    </style>
+    <script>
+    $( function() {
+	var vid = document.getElementById('vid'); 
+	var position = 0;
+    var max = 8034;
+
+    $("#slider").slider({
+    		orientation: "vertical",
+            change: (event, ui) => { seekTo(ui.value) },
+            slide: (event, ui) => { seekTo(ui.value) },
+            // hardcoded video duration in ms
+            max: 8034,
+            min: 0
+
+      });
+
+    $("#slider").slider("value", max);
+
+    $("#slider").position({
+    	at: "left+280 center top+1px",
+    	of: "#vid"
+    })
+
+
+
+    vid.play();
+    vid.pause();
+    function seekTo(val) {
+
+    	if (vid.currentTime != (max - val)/1000) {
+    		vid.currentTime = (max - val)/1000;
+    	}    	
+    	console.log((max - val)/1000)
+    }
+
+});
+</script>
+</head>
+
+<body>
+</body>
+<div>
+    <video width="1920" height="1080" preload='true' id="vid" playsinline muted>
+        <source src="assets/aperture.mp4" type="video/mp4">
+    </video>
+    <div id="video-controls">
+        <div id="slider"></div>
+    </div>
+</div>
+
+</html>
+<!-- // Event listener for the seek bar
+seekBar.addEventListener("change", function() {
+  // Calculate the new time
+  var time = video.duration * (seekBar.value / 100);
+
+  // Update the video time
+  video.currentTime = time;
+}); -->
