@@ -30,3 +30,4 @@ After Photography | Fred Ritchin | Book
 Transforming images : how photography complicates the picture | Barbara Savedoff | Book
 In Defense of the Poor Image | Hito Steyerl | Article
 The Experience Machine: Stan VanDerBeek's Movie-Drome and Expanded Cinema | Gloria Sutton | Book
+Reading David Rimmer: Commentary on the films | Mike Hoolboom + Brett Kashmere (Editors) | [Anthology](https://www.cfmdc.org/cms/sites/default/files/reading_david_rimmer_cfmdc_2014_final.pdf)

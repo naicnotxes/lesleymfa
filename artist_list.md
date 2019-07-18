@@ -43,3 +43,4 @@ George Freidmann | ???? | ? | ... ?????
 Mary Kelly | Dryer Lint! | b. 1941 | Post-Partum Document
 John Cage | Sound | 1912-1992 | 
 Uta Barth | Photographer | b. 1958 | 
+David Rimmer | Filmmaker | b. 1942 | Variations on a Cellophane Wrapper
