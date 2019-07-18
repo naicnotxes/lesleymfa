@@ -4,7 +4,7 @@
 
 #### July 17
 
-Finished Stranger Things 3 this week. I mean yay. Though I do wonder if you make a film that is much more realistic. What films exist where the characters are just killed off when appropriate or for no reason and the ending is ambiguous and bittersweet. 
+Finished Stranger Things 3 this week. I mean yay. Though I do wonder if you make a film that is much more realistic. What films exist where the characters are just killed off when appropriate or for no reason and the ending is ambiguous and bittersweet. *Faerwell my Concubine* maybe?
 
 I think about this in relationship to Experience Machine as well. Sutton was writing that at the period of VanDerBeek's Movie Drome there was much optimism and euphoria about the role of technology and how the connectivity would open up new uses and ways of seeing. (Buckminster Fuller et al.) It reminds me of the Soviet New Man from the turn of the last century. I am always attracted to these moments and the art that comes out of them. I think I enjoy the entertainment of the idea of a eutopian view of technology even though my outlook is much more realistic. I willfully suspend my disbelief like I would for any candy popping summer flic.
 
