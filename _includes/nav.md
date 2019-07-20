@@ -5,6 +5,9 @@
 * ---		
 * [Suggested Reading List]({{ "/reading_list/" | relative_url }})
 * [Suggested Artist List]({{ "/artist_list/" | relative_url }})
+* ---
+* [CV]({{ "cv.pdf" | relative_url }}) 
+* [Selected Work]({{ "/selected/" | relative_url }})
 
 
 
