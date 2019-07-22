@@ -1,4 +1,4 @@
-# [Lesley MFA]({{ "/" | relative_url }})
+# [Low Residency MFA]({{ "/" | relative_url }})
 
 Ian C. Sexton\\
 <isexton@lesley.edu>
