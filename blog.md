@@ -6,7 +6,7 @@
 
 Working on a daily practice investigating the images that I don't like to make at the suggestion of Matt. I am enamoured with a crow in my neighborhood and have been working on tracking it down. I run out of the house every time I hear it caw and try to find it with my phone. The video is vertical, zoomed in to the max and kind of bullshit. There are some interesting moments so far. The first is the gesture to photograph. The moment the camera swings into position for the intended shot or when the camera cuts and it falls from the shoulder. It might be worth it to crack open one of the narrative sequences and pull the heads and tails for each shot in the sequence and use those on the timeline omitting the actual shot. The other interesting moment is the tension between how garbage my shooting is and how I try and always make it look pretty. I am a sucker... and that's okay.
 
-I finished Experience machine and read Hito Steyerl's *In Defense of the Poor Image.* Man I love me a little marxist art criticism. Overall I think I am still digesting sutton and some of here points need a more thorough look. Specifically about the development of interactivity and actual choice. I did design a really bizarre installation in response to it. More on that later.
+I finished Experience machine and read Hito Steyerl's *In Defense of the Poor Image.* Man, I love me a little marxist art criticism. Overall I think I am still digesting Sutton and some of here points need a more thorough look. Specifically about the development of interactivity and actual choice. I did design a really bizarre installation in response to it. More on that later.
 
 
 #### July 20
