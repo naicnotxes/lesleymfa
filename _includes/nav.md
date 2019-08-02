@@ -1,6 +1,7 @@
 
 * [Blog]({{ "/blog/" | relative_url }})
 * [Semester 1 - Fall 2019]({{ "/fall2019/" | relative_url }})
+* ---
 * [Residency 1 - June 2019]({{ "/june2019/" | relative_url }})
 * ---		
 * [Suggested Reading List]({{ "/reading_list/" | relative_url }})
