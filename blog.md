@@ -26,7 +26,7 @@ Following up on the idea of gestures leading up to a shot I gave some thought to
 
 #### fatigue 
 
-<a href="https://youtu.be/IsKMr6y9sgQ" target="_blank"><img src="http://img.youtube.com/vi/IsKMr6y9sgQ/0.jpg" 
+<a href="https://youtu.be/vygebKr6W4M " target="_blank"><img src="http://img.youtube.com/vi/vygebKr6W4M/0.jpg" 
 alt="Fatigue" width="1024" height="576" border="10" /></a>  
 
 Handheld until the blood left my fingers. 
