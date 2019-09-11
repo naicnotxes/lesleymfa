@@ -5,15 +5,16 @@
 #### September 10
 
 Well the Semester is underway and I haven't had a moment to think about any of this. I am dropping off 10 rolls of film tomorrow so hopefully there will be a few things to think about when that comes back. I do feel a bit stalled right now. Hopefully some fresh images will help kick things back into gear. 
+ 
+
+#### August 22nd 
+
+I ordered some clear leader and splicing tape today and am beginning to layout a film using hand cut found footage. I want to composite smaller elements than the frame. I don't want to splice whole pieces of film together but rather cut frames of film up into pieces and arrange them on clear leader forming a composite image. Like *Mothligh*. It would be nice to play with some of the repeating elements to see if I could invoke persistence of vision but I think the tedium is going to get to me. I'm worried that investing this much time will be sort of anticlimactic. No reason not to try but I want to hedge my bets with a few other directions. 
 
 I made this sketch which was the seed which sparked the thought. It is a bit random but I could imagine something here with more considered directional movement and more animation of the sizes of the slivers. 
 
 <a href="https://youtu.be/qYKCQ1_2UO0" target="_blank"><img src="http://img.youtube.com/vi/qYKCQ1_2UO0/0.jpg" 
 alt="Fatigue" width="1024" height="576" border="10" /></a>  
-
-#### August 22nd 
-
-I ordered some clear leader and splicing tape today and am beginning to layout a film using hand cut found footage. I want to composite smaller elements than the frame. I don't want to splice whole pieces of film together but rather cut frames of film up into pieces and arrange them on clear leader forming a composite image. Like *Mothligh*. It would be nice to play with some of the repeating elements to see if I could invoke persistence of vision but I think the tedium is going to get to me. I'm worried that investing this much time will be sort of anticlimactic. No reason not to try but I want to hedge my bets with a few other directions. 
 
 
 #### August 11
