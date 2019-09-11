@@ -1,6 +1,6 @@
 
 * [Blog]({{ "/blog/" | relative_url }})
-* [Semester 1 - Fall 2019]({{ "/fall2019/" | relative_url }})
+* [Fall 2019 - Semester 1]({{ "/fall2019/" | relative_url }})
 * [Suggested Reading List]({{ "/reading_list/" | relative_url }})
 * [Suggested Artist List]({{ "/artist_list/" | relative_url }})
 * ---

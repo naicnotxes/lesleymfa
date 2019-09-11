@@ -2,6 +2,47 @@
 
 ## [TL;DR]({{ "/fall2019/" | relative_url }})
 
+#### September 10
+
+Well the Semester is underway and I haven't had a moment to think about any of this. I am dropping off 10 rolls of film tomorrow so hopefully there will be a few things to think about when that comes back. I do feel a bit stalled right now. Hopefully some fresh images will help kick things back into gear. 
+
+I made this sketch which was the seed which sparked the thought. It is a bit random but I could imagine something here with more considered directional movement and more animation of the sizes of the slivers. 
+
+<a href="https://youtu.be/qYKCQ1_2UO0" target="_blank"><img src="http://img.youtube.com/vi/qYKCQ1_2UO0/0.jpg" 
+alt="Fatigue" width="1024" height="576" border="10" /></a>  
+
+#### August 22nd 
+
+I ordered some clear leader and splicing tape today and am beginning to layout a film using hand cut found footage. I want to composite smaller elements than the frame. I don't want to splice whole pieces of film together but rather cut frames of film up into pieces and arrange them on clear leader forming a composite image. Like *Mothligh*. It would be nice to play with some of the repeating elements to see if I could invoke persistence of vision but I think the tedium is going to get to me. I'm worried that investing this much time will be sort of anticlimactic. No reason not to try but I want to hedge my bets with a few other directions. 
+
+
+#### August 11
+
+So time is flying... I don't feel as though I am getting enough done... perhaps that is okay...
+
+I am still working on this crow thing. It is sketchy at best but it is still happening so we will see. I almost have enough footage to start laying out some structure and excerpts. 
+
+Following up on the idea of gestures leading up to a shot I gave some thought to the shot itself. I made a short film this weekend called *fatigue* I took my first day of vacation since last year and filmed an empty dock for 20+ minutes. I handheld the camera but tried to maintain the starting frame. I am fairly good for a couple of minutes but then it begins to degrade and I start uncontrollably shaking around the 17-minute mark when there is no blood in my fingers. I was hoping for 30 minutes but I ran out of card space (Rookie!) It made me think of another long take I made of a plane descending through the clouds and at the final moment just as the plane touches down I for some reason decide to change the camera position.  
+
+#### fatigue 
+
+<a href="https://youtu.be/IsKMr6y9sgQ" target="_blank"><img src="http://img.youtube.com/vi/IsKMr6y9sgQ/0.jpg" 
+alt="Fatigue" width="1024" height="576" border="10" /></a>  
+
+Handheld until the blood left my fingers. 
+
+#### descent 
+
+<a href="https://youtu.be/f50BwEGKzs8" target="_blank"><img src="http://img.youtube.com/vi/f50BwEGKzs8/0.jpg" 
+alt="Descent" width="1024" height="576" border="10" /></a>  
+
+Impatiently descending through the clouds. 
+
+#### July 30
+
+A little Stan Brakhage tear. I figure I own the Anthology so I should watch them all again. I was able to go see *The Art of Vision* at the Harvard Film Archive in 2017. (Woah it doesn't feel that long ago...) It was something else to see them projected but it's just so inaccessible. I started with *Mothlight* not just because it was the first of his films I ever saw but also because I have interest in creating a short piece that uses laser-cut pieces of film in place of the moths. I need to get over to the Lab and see what kind of trouble I can get into with the machine. Pew Pew 
+I worked through a bunch of the animations after that and I still am in love with the colors he was able to generate. The speed ramps were particularly evident in the animations and it felt so archaic. I don't know if that is because I am used to digital interpolation and the smoothing algorithms. I finished the day with *Window Water Baby Moving* mostly because I have a baby now and I haven't seen it since undergrad. I think I should map out the time in that piece as it flows back on itself in some interesting ways. I just got to the section on time in *The Cinematic* (Whitehall) and I had a simple idea as I was falling asleep that now escapes me... 
+
 #### July 26
 
 Working on a daily practice investigating the images that I don't like to make at the suggestion of Matt. I am enamoured with a crow in my neighborhood and have been working on tracking it down. I run out of the house every time I hear it caw and try to find it with my phone. The video is vertical, zoomed in to the max and kind of bullshit. There are some interesting moments so far. The first is the gesture to photograph. The moment the camera swings into position for the intended shot or when the camera cuts and it falls from the shoulder. It might be worth it to crack open one of the narrative sequences and pull the heads and tails for each shot in the sequence and use those on the timeline omitting the actual shot. The other interesting moment is the tension between how garbage my shooting is and how I try and always make it look pretty. I am a sucker... and that's okay.
