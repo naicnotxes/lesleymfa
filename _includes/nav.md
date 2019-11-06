@@ -3,7 +3,7 @@
 * [Teaching]({{ "/teaching" | relative_url }})
 * ---
 * [Photography]({{ "/photography/" | relative_url }})
-* [Film]({{ "/film/" | relative_url }})
+* [Filmmaking]({{ "/film/" | relative_url }})
 * ---
 * [Fossils]({{ "/fossils/" | relative_url }})
 
