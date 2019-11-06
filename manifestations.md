@@ -9,7 +9,7 @@
 <img src="/img/manifestations/036_36.JPG" alt="" /> 
 <p><em>Untitled 3</em></p>
 
-<img src="/img/manifestations/042_42.JPG" alt="" /> 
+<img src="/img/manifestations/90280023.jpg" alt="" />  
 <p><em>Untitled 4</em></p>
 
 <img src="/img/manifestations/41150002.jpg" alt="" /> 
@@ -29,9 +29,3 @@
 
 <img src="/img/manifestations/43610003.jpg" alt="" /> 
 <p><em>Untitled 10</em></p>
-
-<img src="/img/manifestations/43610008.jpg" alt="" /> 
-<p><em>Untitled 11</em></p>
-
-<img src="/img/manifestations/90280023.jpg" alt="" /> 
-<p><em>Untitled 12</em></p>
