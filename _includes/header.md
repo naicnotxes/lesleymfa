@@ -1,7 +1,5 @@
-# [Low Residency MFA]({{ "/" | relative_url }})
+# [Ian C. Sexton]({{ "/" | relative_url }})
 
-Ian C. Sexton\\
-<isexton@lesley.edu>
+<ics@ian-sexton.com>
 
-[Lesley Art + Design](https://lesley.edu/academics/college-of-art-design)\\
-Low Residency MFA
+
