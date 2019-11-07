@@ -1,7 +1,8 @@
-
-* [Blog]({{ "/blog/" | relative_url }})
+# Current
 * [Fall 2019 - Semester 1]({{ "/fall2019/" | relative_url }})
-* [Suggested Reading List]({{ "/reading_list/" | relative_url }})
-* [Suggested Artist List]({{ "/artist_list/" | relative_url }})
-* ---
-* [Residency 1 - June 2019]({{ "/june2019/" | relative_url }})
+* [Reading List]({{ "/reading_list/" | relative_url }})
+* [Artist List]({{ "/artist_list/" | relative_url }})
+
+Previous
+---
+* [June 2019 - Residency 1]({{ "/june2019/" | relative_url }})
