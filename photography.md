@@ -15,7 +15,7 @@
 
 # Never The Same Again
 
-<img src="/img/ntsa/2_post-industrial_service_economics.jpg" alt="Post-Industrial Service Economics" width="600" height="600"/> 
+<img src="/img/ntsa/2_post-industrial_service_economics.jpg" alt="Post-Industrial Service Economics" width="600" height="auto"/> 
 <p><em>Post-Industrial Service Economics</em></p>
 
 [More...]({{"/ntsa/" | relative_url }})
