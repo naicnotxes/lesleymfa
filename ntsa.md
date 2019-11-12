@@ -1,35 +1,35 @@
 # Never The Same Again
 
-<img src="/img/ntsa/1_in_the_line_light.jpg" alt="In the Line Light" width="600" height="600"/> 
+<img src="/img/ntsa/1_in_the_line_light.jpg" alt="In the Line Light" width="600" height="Auto"/> 
 <p><em>In the Line Light</em></p>
 
-<img src="/img/ntsa/2_post-industrial_service_economics.jpg" alt="Post-Industrial Service Economics" width="600" height="600"/> 
+<img src="/img/ntsa/2_post-industrial_service_economics.jpg" alt="Post-Industrial Service Economics" width="600" height="Auto"/> 
 <p><em>Post-Industrial Service Economics</em></p>
 
-<img src="/img/ntsa/3_cybernatural_camouflage.jpg" alt="Cybernatural Camouflage" width="600" height="600"/> 
+<img src="/img/ntsa/3_cybernatural_camouflage.jpg" alt="Cybernatural Camouflage" width="600" height="Auto"/> 
 <p><em>Cybernatural Camouflage</em></p>
 
-<img src="/img/ntsa/4_electromagnetic_emissions.jpg" alt="Electromagnetic Emissions" width="600" height="600"/> 
+<img src="/img/ntsa/4_electromagnetic_emissions.jpg" alt="Electromagnetic Emissions" width="600" height="Auto"/> 
 <p><em>Electromagnetic Emissions</em></p>
 
-<img src="/img/ntsa/6_split_screen.jpg" alt="Split Screen" width="600" height="600"/> 
+<img src="/img/ntsa/6_split_screen.jpg" alt="Split Screen" width="600" height="Auto"/> 
 <p><em>Split Screen</em></p>
 
-<img src="/img/ntsa/8_up_against_the_wall.jpg" alt="Up Against The Wall" width="600" height="600"/> 
+<img src="/img/ntsa/8_up_against_the_wall.jpg" alt="Up Against The Wall" width="600" height="Auto"/> 
 <p><em>Up Against The Wall</em></p>
 
-<img src="/img/ntsa/9_liberal_social_warfare_state.jpg" alt="Liberal Social Warfare State" width="600" height="600"/> 
+<img src="/img/ntsa/9_liberal_social_warfare_state.jpg" alt="Liberal Social Warfare State" width="600" height="Auto"/> 
 <p><em>Liberal Social Warfare State</em></p>
 
-<img src="/img/ntsa/11_evil_doesn't_live_here.jpg" alt="Evil Doesn’t Live Here" width="600" height="600"/> 
+<img src="/img/ntsa/11_evil_doesn't_live_here.jpg" alt="Evil Doesn’t Live Here" width="600" height="Auto"/> 
 <p><em>Evil Doesn’t Live Here</em></p>
 
-<img src="/img/ntsa/12_the_infrastructures_of_fear.jpg" alt="The Infrastructures of Fear" width="600" height="600"/> 
+<img src="/img/ntsa/12_the_infrastructures_of_fear.jpg" alt="The Infrastructures of Fear" width="600" height="Auto"/> 
 <p><em>The Infrastructures of Fear</em></p>
 
-<img src="/img/ntsa/13_the_impact.jpg" alt="The Impact" width="600" height="600"/> 
+<img src="/img/ntsa/13_the_impact.jpg" alt="The Impact" width="600" height="Auto"/> 
 <p><em>The Impact</em></p>
 
-<img src="/img/ntsa/15_the_aftermath.jpg" alt="The Aftermath" width="600" height="600"/> 
+<img src="/img/ntsa/15_the_aftermath.jpg" alt="The Aftermath" width="600" height="Auto"/> 
 <p><em>The Aftermath</em></p>
 
