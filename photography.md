@@ -1,4 +1,9 @@
 
+# Current Investigations
+
+<img src="/img/multi_pano/decordova_long-crop.jpg" alt="" /> 
+<p><em>Durational Landscape 01</em></p>
+
 # Lightscapes
  
 [![Lightscape 002]({{"/img/lightscape/lightscape-002.jpg" | relative_url }})]({{"/lightscapes/" | relative_url }}) *Lightscape 002*
