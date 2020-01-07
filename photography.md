@@ -1,5 +1,5 @@
 
-# Current Investigations
+# Durational Landscapes
 
 <img src="/img/multi_pano/decordova_long-crop.jpg" alt="" /> 
 <p><em>Durational Landscape 01</em></p>
