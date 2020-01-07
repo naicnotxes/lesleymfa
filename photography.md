@@ -5,8 +5,9 @@
 <p><em>Durational Landscape 01</em></p>
 
 # Lightscapes
- 
-[![Lightscape 002]({{"/img/lightscape/lightscape-002.jpg" | relative_url }})]({{"/lightscapes/" | relative_url }}) *Lightscape 002*
+
+<a href="/lightscapes/"><img src="/img/lightscape/lightscape-002.jpg" alt="" /> </a>
+<p><em>Lightscape 002</em></p>
 
 [More...]({{"/lightscapes/" | relative_url }})
 
