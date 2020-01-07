@@ -1,5 +1,5 @@
 # Current
-* [June 2019 - Residency 1]({{ "/jan2020/" | relative_url }})
+* [January 2020 - Residency 2]({{ "/jan2020/" | relative_url }})
 * [Reading List]({{ "/reading_list/" | relative_url }})
 * [Artist List]({{ "/artist_list/" | relative_url }})
 

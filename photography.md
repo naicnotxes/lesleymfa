@@ -16,6 +16,9 @@
 <a href="/fragmentations/"><img src="/img/multi_pano/bridge.jpg" alt="" /> </a>
 <p><em>Fragmentation 01</em></p>
 
+[More...]({{"/fragmentations/" | relative_url }})
+
+
 # Manifestations
 
 <a href="/manifestations/"><img src="/img/manifestations/007_7.JPG" alt="" /> </a>
