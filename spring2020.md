@@ -2,15 +2,17 @@
 
 Artist Mentor: Ethan Berry
 
+Faculty Advisor: Andy Graydon
+
 ### Artist Statement
 
 ...
 
 
 
-## Photography:
 
-#### Found Art
+
+# Found Art
 ![found]({{"/img/spring2020/found_art/presentation.001.jpeg" | relative_url }}) *Community Barricade*
 ![found]({{"/img/spring2020/found_art/presentation.002.jpeg" | relative_url }}) *Bollard Bonnet*
 ![found]({{"/img/spring2020/found_art/presentation.003.jpeg" | relative_url }}) *Life Buoy*
@@ -19,10 +21,11 @@ Artist Mentor: Ethan Berry
 ![found]({{"/img/spring2020/found_art/presentation.006.jpeg" | relative_url }}) *Border Wall*
 ![found]({{"/img/spring2020/found_art/presentation.007.jpeg" | relative_url }}) *Border Wall Detail*
 
+# Photography:
+
 #### Textures
 ![textures]({{"/img/spring2020/textures/netting.jpg" | relative_url }}) *Mesh*
 ![textures]({{"/img/spring2020/textures/reeds.jpg" | relative_url }}) *Lattice*
-![textures]({{"/img/spring2020/textures/pine_needles_01.jpg" | relative_url }}) *Bracken*
 
 #### Durational Imaging
 ![durational]({{"/img/spring2020/multi-exps/burg.jpg" | relative_url }}) *burg*
@@ -31,18 +34,11 @@ Artist Mentor: Ethan Berry
 ![durational]({{"/img/spring2020/multi-exps/forest_02.jpg" | relative_url }}) *forest*
 
 #### Side-Slip
-![side-slip]({{"/img/spring2020/wonky/branch_texture.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/chain_link.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/dark_trees.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/liquid.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/sunset_01.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/tree_grid.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/tree_movement.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/trees_texture.jpg" | relative_url }}) **
-![side-slip]({{"/img/spring2020/wonky/trunks.jpg" | relative_url }}) **
+* [Side Slip]({{ "/side_slip/" | relative_url }})
+Some wonky miscans
 
 
-## Video:
+# Video:
 
 #### Fragmentation
 [![Fragmentation]({{"/img/stills/fragmentation.png" | relative_url}})](https://vimeo.com/405206621/63c124d1db) *Fragmentation*
