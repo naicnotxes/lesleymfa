@@ -2,6 +2,8 @@
 
 Artist Mentor: Ethan Berry
 
+Faculty Advisor: Andy Graydon
+
 #### Side-Slip
 ![side-slip]({{"/img/spring2020/wonky/branch_texture.jpg" | relative_url }}) **
 ![side-slip]({{"/img/spring2020/wonky/chain_link.jpg" | relative_url }}) **
