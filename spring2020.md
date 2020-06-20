@@ -6,9 +6,11 @@ Faculty Advisor: Andy Graydon
 
 ### Artist Statement
 
-...
+This semester my original plans were shattered by the global pandemic. The work/life balance was upturned and it felt as though all time slipped away. I have included some tongue in cheek work that I had been making during museum visits. This found art is supposed to poke a bit of fun at the seeming ability to recontextualize any object as a profound work of art. However, as the pandemic wears on and protesters engage with more serious issues these begin to feel a bit trite. The difficulty in engaging in new ideas or studio work more generally meant I was often falling back on old techniques. The multi-exposures stem from work last residency but unfortunately don't push the ideas all that much further. 
 
+I have also been working on a short animation that has been shelved due to a lack of access to facilities. I was able to digitize a brief segment before the lab closed. I also have been digging into the archives of my footage and trying to find motifs and relationships as a way to focus during the lockdown. The formal aspects investigate the oscillation and moment in-between frames. 
 
+Out of frustration with my inability to maintain a solid studio practice I organized a small salon with the AgX membership to discuss studio practices during the lockdown. The goal was to share methods and strategies that had worked and illustrated hardships so we might collectively develop solutions. We also spent some time discussing the future of exhibitions though specifically centered on film festivals as a venue. 
 
 
 
