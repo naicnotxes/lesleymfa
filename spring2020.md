@@ -48,7 +48,6 @@ Some wonky miscans
 #### Mechanistics
 [![Mechanistics]({{"/img/stills/mechanistics.png" | relative_url}})](https://vimeo.com/430995196/d23fc5e979) *Mechanistics*
 
-#### 
 
 ## Bibliography
 
