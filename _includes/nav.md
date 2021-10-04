@@ -8,8 +8,7 @@
 * [Fossils]({{ "/fossils/" | relative_url }})
 
 ---
-[Lesley Art + Design]({{ "lesley_mfa" | relative_url }})\\
-Low Residency MFA
+
 
 
 
