@@ -15,6 +15,10 @@ This course is an in-depth look into lighting for film and video with an emphasi
 
 # Boston University
 
+## Production I
+
+An intensive course in all the fundamental aspects of motion picture production. Students learn to use cameras, sound recording equipment and editing software and then apply these skills to several short productions. The course emphasizes the language of visual storytelling and the creative interplay of sound and image.
+
 ## Production II 
 
 Production II is a hands-on course intended to teach the skills and techniques that are essential to developing, producing and shooting narrative short films using the Canon C-100. Students will gain a theoretical and practical understanding of the key elements of filmmaking. This includes story structure, directing actors, editing, cinematography, producing, and working with sync sound via the double system. The final project will be a well-crafted, festival-ready short film. The goal of the course is to learn how to work collectively in the service of a narrative.
