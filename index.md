@@ -1,4 +1,4 @@
-#### Artist Statement 2019
+## Artist Statement 
 
 
 I lost the negative sometime in the early 2000s. I might find it again, perhaps in an old book, or an envelope in a forgotten drawer. Though by now my hope has dwindled. It exists only as a single print. A little 5x7 that sits in an overly large frame at my parent's house. I should rescue it, reframe it... but I won’t.
