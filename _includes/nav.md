@@ -5,6 +5,7 @@
 ---  
 * [Photography]({{ "/photography/" | relative_url }})
 * [Filmmaking]({{ "/film/" | relative_url }})
+* [Volumes]({{ "/volumes/" | relative_url }})
 * [Fossils]({{ "/fossils/" | relative_url }})
 
 ---
